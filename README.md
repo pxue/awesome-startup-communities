@@ -43,7 +43,7 @@ Follow me on Twitter [@pxue](https://x.com/pxue) for community tips and hacks.
 
 ## General chat
 
-[Unicorn Embassy](https://unicornembassy.com): International community for emigrant tech founders, with active chapters in 8 cities (Yerevan, Tbilisi, Belgrade, Dubai, Istanbul, Barcelona, Valencia, Bali). 150+ events: pitch sessions, masterminds, founder dinners. Bilingual EN/RU. Free.
+[Unicorn Embassy](https://unicornembassy.com): International community of founders who build IT products and the people who work with them. Free meetups and pitch sessions since 2023: 200+ events in 9 cities across 8 countries (Yerevan, Tbilisi, Batumi, Istanbul, Valencia, Belgrade, Dubai, Bali, Bangkok).
 
 [Rands leadership slack server 🌶️🌶️🌶️](https://randsinrepose.com/welcome-to-rands-leadership-slack/): Invite only, wide range of topics that cover leadership & tech.
 
