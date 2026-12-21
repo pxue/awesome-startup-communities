@@ -154,6 +154,8 @@ Brag about your "#1 on product hunt" badge on your marketing site.
 
 [RadarMakers](https://radarmakers.com/): Free launchpad for indie makers. Products get upvotes, comments, and ratings on idea, execution, design, and value.
 
+[AfterPrompt](https://afterpromptapp.com/): Free community for people who build with AI. Post what you made with the prompt behind it, get feedback, find events and groups.
+
 ## Bonus
 
 [the hive index](https://thehiveindex.com/): curated list of top online communities.
