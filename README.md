@@ -41,6 +41,8 @@ Follow me on Twitter [@pxue](https://x.com/pxue) for community tips and hacks.
 
 [YC co-founder matching 🌶️](https://www.ycombinator.com/cofounder-matching): Match with co-founders based on your preferences for interests, skills, location, and more, and start building your company.
 
+[Clinko](https://clinko.ai/use-cases/cofounder-en): Search shared profiles through an MCP-compatible AI assistant. The example shows how to specify robotics experience and hours per week.
+
 ## General chat
 
 [Unicorn Embassy](https://unicornembassy.com): International community for emigrant tech founders, with active chapters in 8 cities (Yerevan, Tbilisi, Belgrade, Dubai, Istanbul, Barcelona, Valencia, Bali). 150+ events: pitch sessions, masterminds, founder dinners. Bilingual EN/RU. Free.
